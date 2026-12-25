@@ -5,4 +5,5 @@ A collection of macOS LPE exploits for vulnerabilities discovered and reported t
 ## List of exploits
 
 - [CVE-2026-112445](./CVE-2026-112445/): uscwoap LPE
+- [CVE-2026-113917](./CVE-2026-113917/): MetricMeasurement sandbox escape + LPE
 - 
